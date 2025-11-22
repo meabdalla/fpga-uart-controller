@@ -1,7 +1,7 @@
 # FPGA UART Controller (VHDL)
 
 ## 📄 Overview
-A robust, synthesizable **UART (Universal Asynchronous Receiver-Transmitter)** controller implemented in VHDL. This module enables serial communication between an FPGA (e.g., Artix-7) and a PC or microcontroller.
+A robust, synthesizable **UART (Universal Asynchronous Receiver-Transmitter)** controller implemented in VHDL. This module enables serial communication between an FPGA (e.g., **Cyclone V**) and a PC or microcontroller.
 
 **Key Features:**
 - **Configurable Baud Rate:** Generic parameter for clock frequency and baud rate.
@@ -11,7 +11,8 @@ A robust, synthesizable **UART (Universal Asynchronous Receiver-Transmitter)** c
 
 ## 🛠️ Specifications
 - **Language:** VHDL-2008
-- **Target:** Xilinx Artix-7 / Spartan-6 / Cyclone V
+- **Target:** Intel/Altera Cyclone V (5CSEBA6U2317)
+- **Tools:** Quartus II 17, Powerplay/Power Analyzer
 - **Resources:** ~50 LUTs, ~40 Flip-Flops
 
 ## 🏗️ Architecture
@@ -21,7 +22,7 @@ The design consists of two main state machines:
 
 ## 🚀 Simulation
 A testbench `tb_uart.vhd` is provided.
-1.  Open ModelSim / Vivado Simulator.
+1.  Open ModelSim (Intel FPGA Edition).
 2.  Compile `uart.vhd` and `tb_uart.vhd`.
 3.  Run simulation for 10ms.
 
